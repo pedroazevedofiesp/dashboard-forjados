@@ -1,0 +1,20 @@
+tipo;codigo;componente;descricao_componente;cnae;grupo;descricao_grupo
+NCM;81129900;FORA;Obras de nióbio, gálio, háfnio, índio, rênio e tálio;2531;G1;Obras de nióbio, gálio, háfnio, índio, rênio e tálio
+NCM;76169900;NFE;Forjados de metais não ferrosos;2531;G2;Outras obras de alumínio
+NCM;75089000;NFE;Forjados de metais não ferrosos;2531;G3;Outras obras de níquel
+NCM;75089010;NFE;Forjados de metais não ferrosos;2531;G3;Outras obras de níquel
+NCM;75089090;NFE;Forjados de metais não ferrosos;2531;G3;Outras obras de níquel
+NCM;73261100;ACO;Forjados de ferro e aço;2531;G4;Esferas para moinhos, forjadas ou estampadas, de ferro ou aço
+NCM;73261900;ACO;Forjados de ferro e aço;2531;G5;Outras obras forjadas ou estampadas, de ferro ou aço
+NCM;74192000;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;74199100;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;78060000;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;78060090;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;79070000;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;79070090;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;80070000;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+NCM;80070090;NFE;Forjados de metais não ferrosos;2531;G6;Outras obras de zinco, chumbo, cobre e estanho
+PRODLIST;2531.2010;ACO;Forjados de ferro e aço;2531;;
+PRODLIST;2531.9010;ACO;Forjados de ferro e aço;2531;;
+PRODLIST;2531.2020;NFE;Forjados de metais não ferrosos;2531;;
+PRODLIST;2531.9020;NFE;Forjados de metais não ferrosos;2531;;

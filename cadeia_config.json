@@ -1,0 +1,134 @@
+{
+  "_leia_me": "Tudo que é específico do setor na aba Cadeia Produtiva. Para replicar para outro CNAE, troque os valores abaixo seguindo COMO_REPLICAR_CADEIA.md, rode extrair_cadeia.py e build_data.py. Códigos de 5 dígitos são produtos da TRU do IBGE; de 4 dígitos, atividades.",
+  "produto": "25001",
+  "atividade": "2500",
+  "nome": "Produtos de metal",
+  "nome_produto": "produtos de metal",
+  "descricao_produto": "Produtos de metal, exceto máquinas e equipamentos (inclui forjados)",
+  "titulo": "Para onde vão os produtos de metal",
+  "nota_insumos": "O IBGE não separa os insumos por produto, então o lado esquerdo usa a estrutura de custos da atividade 2500 (fabricação de produtos de metal), proporcional à produção do produto.",
+  "nota_escopo": "Nas Contas Nacionais, o IBGE não separa os forjados: eles estão no produto 25001 e na atividade 2500, junto com estruturas metálicas, embalagens, ferramentas e outros produtos de metal. Os forjados são cerca de 1% da receita dessa atividade, então o diagrama mostra a cadeia em volta do setor, não a das forjarias. A construção, o maior comprador aqui, compra sobretudo estruturas e esquadrias. Segundo o Sindiforja, citado no diagnóstico setorial, os clientes das forjarias são principalmente autopeças, veículos, máquinas agrícolas e rodoviárias, petróleo, ferrovias e energia.",
+  "_principais_clientes": "Usados na frase do topo: '<pct>% foram para <rotulo>'. Escolha pelos dados (python extrair_cadeia.py --sugerir).",
+  "principais_clientes": {
+    "cods": [
+      "2800",
+      "2991",
+      "2992",
+      "3000"
+    ],
+    "rotulo": "fabricantes de máquinas, veículos e autopeças, os clientes típicos das forjarias"
+  },
+  "_empregos_rais": "Opcional. Setores do painel cuja RAIS entra no link 'Empregos formais'. Fica vazio: a atividade 2500 inclui muito mais que forjados.",
+  "empregos_rais": [],
+  "_cenario_demanda": "Simulador de cenários, aba de demanda: o grupo de clientes cuja demanda o usuário ajusta (cods = atividades compradoras da TRU) e as perguntas mostradas.",
+  "cenario_demanda": {
+    "clientes": {
+      "cods": [
+        "2800",
+        "2991",
+        "2992",
+        "3000"
+      ],
+      "rotulo": "máquinas, veículos e autopeças",
+      "pergunta": "Como fica a demanda dos fabricantes de máquinas, veículos e autopeças até 2030?"
+    },
+    "familias": {
+      "pergunta": "E o consumo das famílias?"
+    },
+    "nota_pesos": "para todos os produtos de metal; servem só como aproximação para os forjados, que dependem mais de máquinas e veículos"
+  },
+  "_elos": "Botões acima do diagrama, em ordem da cadeia. centro = código da atividade que o botão abre; \"produto\" abre o produto acima. rotulo é opcional.",
+  "elos": [
+    {
+      "itens": [
+        {
+          "label": "Siderurgia",
+          "centro": "2491"
+        },
+        {
+          "label": "Metalurgia de não ferrosos",
+          "centro": "2492"
+        }
+      ]
+    },
+    {
+      "itens": [
+        {
+          "label": "Produtos de metal (com forjados)",
+          "centro": "produto"
+        }
+      ]
+    },
+    {
+      "rotulo": "clientes das forjarias",
+      "itens": [
+        {
+          "label": "Autopeças",
+          "centro": "2992"
+        },
+        {
+          "label": "Montadoras",
+          "centro": "2991"
+        },
+        {
+          "label": "Máquinas mecânicas",
+          "centro": "2800"
+        },
+        {
+          "label": "Outros equip. de transporte",
+          "centro": "3000"
+        },
+        {
+          "label": "Manutenção de máquinas",
+          "centro": "3300"
+        }
+      ]
+    },
+    {
+      "rotulo": "maior comprador de produtos de metal",
+      "itens": [
+        {
+          "label": "Construção",
+          "centro": "4180"
+        }
+      ]
+    }
+  ],
+  "_grupos_cor": "Compradores com cor própria no diagrama (os demais ficam cinza). cor = um dos tokens --series-1 a --series-8 de css/style.css.",
+  "grupos_cor": [
+    {
+      "cods": [
+        "2800",
+        "2700"
+      ],
+      "cor": "series-1"
+    },
+    {
+      "cods": [
+        "2992",
+        "2991",
+        "3000"
+      ],
+      "cor": "series-3"
+    },
+    {
+      "cods": [
+        "3300"
+      ],
+      "cor": "series-8"
+    },
+    {
+      "cods": [
+        "2491",
+        "2492"
+      ],
+      "cor": "series-2"
+    },
+    {
+      "cods": [
+        "4180"
+      ],
+      "cor": "series-7"
+    }
+  ]
+}

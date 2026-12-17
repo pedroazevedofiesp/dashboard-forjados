@@ -1,0 +1,73 @@
+"Ano";"cnae_subclasse";"Codigo_Prodlist";"Descricao";"Valor_Producao_mil_R";"Sigilo"
+2007;"2531";"2531.2010";"Ferro e aço forjado em formas ou peças";643357,862;FALSE
+2007;"2531";"2531.2020";"Metais não-ferrosos forjados em formas ou peças (de cobre, níquel, etc.)";241956,081;FALSE
+2007;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2007;"2531";"2531.9020";"Serviço de forjaria de metais não-ferrosos";NA;TRUE
+2008;"2531";"2531.2010";"Ferro e aço forjado em formas ou peças";842808,767;FALSE
+2008;"2531";"2531.2020";"Metais não-ferrosos forjados em formas ou peças (de cobre, níquel, etc.)";107165,009;FALSE
+2008;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";20827,801;FALSE
+2008;"2531";"2531.9020";"Serviço de forjaria de metais não-ferrosos";22667,773;FALSE
+2009;"2531";"2531.2010";"Ferro e aço forjado em formas ou peças";587130,299;FALSE
+2009;"2531";"2531.2020";"Metais não ferrosos forjados em formas ou peças (de cobre, níquel, etc.)";128126,718;FALSE
+2009;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";8291,573;FALSE
+2009;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";10389,812;FALSE
+2010;"2531";"2531.2010";"Ferro e aço forjado em formas ou peças";678581,53;FALSE
+2010;"2531";"2531.2020";"Metais não ferrosos forjados em formas ou peças (de cobre, níquel, etc.)";125201,766;FALSE
+2010;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";11952,363;FALSE
+2010;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";5929,92;FALSE
+2011;"2531";"2531.2010";"Ferro e aço forjados em formas ou peças";788673,206;FALSE
+2011;"2531";"2531.2020";"Metais não ferrosos forjados em formas ou peças (de cobre, níquel, etc.)";150793,716;FALSE
+2011;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2011;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2012;"2531";"2531.2010";"Ferro e aço forjado em formas e peças";644089,572;FALSE
+2012;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";100831,901;FALSE
+2012;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2012;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2013;"2531";"2531.2010";"Ferro e aço forjado em formas ou peças";752328,91;FALSE
+2013;"2531";"2531.2020";"Metais não-ferrosos forjados em formas ou peças (de cobre, níquel, etc)";86774,982;FALSE
+2013;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2013;"2531";"2531.9020";"Serviço de forjaria de metais não-ferrosos";NA;TRUE
+2014;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";576969;FALSE
+2014;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";119877;FALSE
+2014;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2014;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2015;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";336757;FALSE
+2015;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";NA;TRUE
+2015;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2015;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";0;FALSE
+2016;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";386453;FALSE
+2016;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";609764;FALSE
+2016;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2016;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2017;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";634660;FALSE
+2017;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";599826;FALSE
+2017;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2017;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2018;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";723240;FALSE
+2018;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";441069;FALSE
+2018;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";6378;FALSE
+2018;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";15428;FALSE
+2019;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";951396;FALSE
+2019;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";695259;FALSE
+2019;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2019;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2020;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";1074679;FALSE
+2020;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";616973;FALSE
+2020;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2020;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2021;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";1463343;FALSE
+2021;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";902459;FALSE
+2021;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2021;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2022;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";1549375;FALSE
+2022;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";1038081;FALSE
+2022;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";10753;FALSE
+2022;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";6745;FALSE
+2023;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";1300007;FALSE
+2023;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";1374413;FALSE
+2023;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2023;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE
+2024;"2531";"2531.2010";"Ferro e aço forjado em formas e peças (p. ex. ferraduras, portinholas de ventilação, suportes de núcleos de fundição peças artísticas de ferro ou aço forjado, etc.).";1294296;FALSE
+2024;"2531";"2531.2020";"Metais não ferrosos forjados em formas e peças (de cobre, níquel, etc.)";319210;FALSE
+2024;"2531";"2531.9010";"Serviço de forjaria de ferro e aço";NA;TRUE
+2024;"2531";"2531.9020";"Serviço de forjaria de metais não ferrosos";NA;TRUE

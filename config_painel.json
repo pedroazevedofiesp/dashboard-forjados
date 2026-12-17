@@ -1,0 +1,102 @@
+{
+  "_comentario": "Tudo o que muda de um setor para outro fica aqui. build_data.py lê este arquivo, monta os nomes dos CSVs a partir de slug/rotulo_arquivo e repassa o bloco inteiro para data.json (meta.config), de onde index.html/js/main.js tiram rótulos e textos.",
+  "setor": {
+    "nome": "Setor de Forjados",
+    "titulo": "Painel do Setor de Forjados",
+    "nome_curto": "forjados",
+    "slug": "forjados",
+    "rotulo_arquivo": "Forjados",
+    "seletor": "lista",
+    "periodo_slider_padrao": {
+      "inicio": 2016,
+      "fim": 2026
+    },
+    "ano_base_precos": 2024,
+    "descricao_meta": "Painel do setor de forjados de aço e de metais não ferrosos (CNAE 25.31-4): produção, emprego, comércio exterior, mercado doméstico, crédito e cadeia produtiva."
+  },
+  "diagnostico": {
+    "chapeu": "Diagnóstico setorial · FIESP · dezembro de 2026",
+    "titulo": "Planejamento estratégico setorial: forjados de aço e de metais não ferrosos e suas ligas",
+    "linha_fina": "Avaliação da competitividade da forjaria brasileira (CNAE 25.31-4) feita pela FIESP, como base de discussão para um plano de ações. O próprio documento se define como insumo inicial, sujeito a validação e ajustes.",
+    "pdf": "assets/docs/diagnostico-setorial-forjaria.pdf",
+    "pdf_info": "75 páginas, 3,2 MB",
+    "nota": "O painel segue os recortes do diagnóstico. A cesta completa de produtos (slides 19 e 22) vale para os totais em dólares, os produtos, os estados e a comparação mundial. A balança em reais, os países parceiros e o mercado doméstico (slides 14, 18, 21 e 24) consideram só metais não ferrosos, sem os forjados de aço (NCM 7326.11 e 7326.19) e sem nióbio e metais afins (8112.99)."
+  },
+  "_divisoes": "Dados do IBGE que só existem por divisão CNAE (PIM-PF, IPP, PINTEC). Forjados são uma classe da divisão 25.",
+  "divisoes": {
+    "25": {
+      "codigo": "25",
+      "cnae": "25",
+      "rotulo": "Produtos de metal",
+      "descricao": "Fabricação de produtos de metal, exceto máquinas e equipamentos",
+      "financeiro_arquivo": "Dados_Financeiros_Forjados_25.csv",
+      "producao_arquivo": "Producao_Fisica_Mensal_Produtos_Metal_25.csv",
+      "producao_titulo": "Produção da divisão de produtos de metal",
+      "producao_descricao": "Índice de produção física da divisão 25 do IBGE (PIM-PF, \"3.25 Fabricação de produtos de metal, exceto máquinas e equipamentos\"). O IBGE não abre a PIM-PF por classe: o índice inclui estruturas metálicas, embalagens, ferramentas e outros produtos de metal. Os forjados são cerca de 1% da receita da divisão, então o índice mostra o ambiente do setor, não a produção das forjarias.",
+      "ipp_coluna": "ipp_setor_indice_25",
+      "ipp_rotulo": "IPP da divisão de produtos de metal",
+      "divisao_energia": 25
+    }
+  },
+  "cnaes": [
+    {
+      "codigo": "2531",
+      "cnae": "25.31-4",
+      "rotulo": "Forjados",
+      "rotulo_exec": "Forjados de aço e não ferrosos",
+      "descricao": "Produção de forjados de aço e de metais não ferrosos e suas ligas",
+      "divisao": "25",
+      "comex_residual": false,
+      "nota_comex": "A cesta é a do diagnóstico setorial. Quase três quartos da exportação são obras de nióbio e metais afins (NCM 8112.99), que não vêm das forjarias típicas. As posições de alumínio, níquel, zinco, chumbo, cobre e estanho são \"outras obras\" e incluem produtos que não são forjados. Por isso a balança em reais e os países parceiros seguem o recorte do diagnóstico: só metais não ferrosos, sem nióbio.",
+      "cesta_ncm": "10 NCMs vigentes, as mesmas do diagnóstico setorial da FIESP: esferas e outras obras forjadas ou estampadas de ferro ou aço (7326.11 e 7326.19), obras de alumínio (7616.99), de níquel (7508.90), de cobre (7419.20), de chumbo, zinco e estanho (7806, 7907 e 8007) e de nióbio e metais afins (8112.99), mais os códigos antigos equivalentes. Peças forjadas classificadas no produto final (virabrequins, bielas, autopeças) e barras forjadas ficam fora.",
+      "sem_comex": false
+    }
+  ],
+  "agregados": [],
+  "_mercado": "producao = pia_empresa usa o VBPI da classe (PIA-Empresa), como o diagnóstico; sem o campo, usa a PIA-Produto. ncm_fora = NCMs da cesta que não entram no consumo aparente.",
+  "mercado": {
+    "producao": "pia_empresa",
+    "ncm_fora": [
+      "81129900",
+      "73261100",
+      "73261900"
+    ],
+    "nota": "Mesmo recorte do diagnóstico setorial (slides 14 e 24). Produção: IBGE, PIA-Empresa, valor bruto da produção industrial (VBPI) das empresas da classe 25.31; comércio: MDIC/Comex Stat, convertido pelo câmbio médio do ano, só metais não ferrosos, sem nióbio e metais afins. Os forjados de aço (NCM 7326.11 e 7326.19) ficam fora do comércio, mas a produção é da classe inteira, com o aço: a penetração da importação seria maior com eles.",
+    "nota_produtos": "Produção por produto: PIA-Produto (IBGE), que conta qualquer empresa industrial, com os serviços de forjaria por encomenda; por isso a soma não é igual à produção dos gráficos acima."
+  },
+  "nota_cesta_comex": "O comércio exterior usa a cesta de produtos (NCM) dos slides 19 e 22 do diagnóstico setorial de forjaria da FIESP. A balança em reais, os países parceiros e o mercado doméstico usam só metais não ferrosos, sem nióbio (slides 14, 18, 21 e 24).",
+  "comex_municipio_nota": "Só metais não ferrosos (posições 7508, 7616, 7806, 7907, 8007 e 8112): o arquivo por município abre até 4 dígitos, e nas posições do aço (7326) e do cobre (7419) a maior parte é de produtos fora da cesta.",
+  "rotulos_hs": {
+    "732611": "Esferas para moinhos, forjadas ou estampadas, de ferro ou aço",
+    "732619": "Outras obras forjadas ou estampadas, de ferro ou aço",
+    "741920": "Outras obras de cobre, moldadas, estampadas ou forjadas",
+    "741991": "Outras obras de cobre, moldadas, estampadas ou forjadas (código até 2021)",
+    "750890": "Outras obras de níquel",
+    "761699": "Outras obras de alumínio",
+    "7806": "Outras obras de chumbo",
+    "7907": "Outras obras de zinco",
+    "8007": "Obras de estanho",
+    "811299": "Obras de nióbio, gálio, háfnio, índio, rênio e tálio"
+  },
+  "blocos_opcionais": {
+    "decom": null
+  },
+  "cestas_externas": {
+    "barras_aco": "Barras de aço (matéria-prima)",
+    "outras_aco": "Outras obras de ferro ou aço (7326.90)",
+    "maquinas": "Prensas e máquinas para forjar, estampar e cortar metais"
+  },
+  "comex_recorte": {
+    "_comentario": "Recorte do diagnóstico (slides 14, 18, 21 e 24): vale para a balança em R$, países parceiros, participação da China e simulador. Os demais gráficos de comércio usam a cesta completa (slides 19 e 22).",
+    "ncm_fora": [
+      "81129900",
+      "73261100",
+      "73261900"
+    ],
+    "rotulo": "metais não ferrosos, sem nióbio",
+    "periodo": [
+      2010,
+      2025
+    ]
+  }
+}
